@@ -206,10 +206,11 @@ outputs:
         - aiohttp>=3.12.14,<4 # Needed for opensearch-py's async extra
         - opentelemetry-api >=1.40.0
         - pydantic >=2.10
+        - pymysql <1.2.1
         - python-dateutil
         - sqlalchemy-with-aiomysql
         - sqlalchemy-with-aiosqlite
-        - uuid-utils <1.0.0
+        - uuid-utils >=1.0.0
 
     tests:
       - python:
@@ -292,7 +293,7 @@ outputs:
         - diracx-db ==${{ version }}
         - diracx-logic ==${{ version }}
         - diracx-tasks ==${{ version }}
-        - fastapi >=0.121.0,<0.137.0
+        - fastapi >=0.141.1,<0.142.0
         - httpx2
         - joserfc
         - opentelemetry-api >=1.40.0
@@ -397,14 +398,13 @@ outputs:
         - joserfc
         - opentelemetry-proto
         - opentelemetry-sdk
-        - pytest <9.1.0
+        - pytest
         - pytest-asyncio >=1.1.0
         - pytest-cov
         - pytest-github-actions-annotate-failures
-        - pytest-lazy-fixtures
         - pytest-xdist
         - sqlalchemy
-        - uuid-utils <1.0.0
+        - uuid-utils >=1.0.0
 
     tests:
       - python:
