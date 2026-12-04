@@ -1,5 +1,5 @@
 context:
-  version: "0.7.0"
+  version: "0.8.0"
 
 recipe:
   name: diracx
@@ -14,7 +14,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-api/diracx_api-${{ version }}.tar.gz
-        sha256: fb384f229cf4b0fd496a34da91e8285fca24006216a74ee2e6d7bfc3c8001d11
+        sha256: 139a205021da9f38a2c0da0f016491b15709f98de7516ad8bc326b87a594892f
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -52,7 +52,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-cli/diracx_cli-${{ version }}.tar.gz
-        sha256: 11b0a03c414e9b3718f417425fc670debdf863d154b6543ddd942c7192d348f0
+        sha256: f8deddd531e2846c8a7beb4fe5396285e8f642f2a5efbc5315225314eb41fe50
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -100,7 +100,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-client/diracx_client-${{ version }}.tar.gz
-        sha256: 3476d07642901c631e1b254cdc92ff8c145aab4387cc1b94661a66d09671c685
+        sha256: 51d4928cc6c51a28b16d73e5d1ce241665c6f4ca041f62d6e65f145dbbb5dc21
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -140,7 +140,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-core/diracx_core-${{ version }}.tar.gz
-        sha256: 02eb431f94a74d14799a4f30a5c4cf8356af199949576c0ca6d3b31f40aae232
+        sha256: cc01bd1bdf4d0ab6cb19aeceb10193b71fc056e6c48c0475f405d3075e14b6fe
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -165,7 +165,7 @@ outputs:
         - pydantic >=2.10
         - pyyaml
         - sh
-        - signurlarity >=0.3.1
+        - signurlarity >=0.3.2
 
     tests:
       - python:
@@ -185,7 +185,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-db/diracx_db-${{ version }}.tar.gz
-        sha256: cc8ec04fddcc559a873353365cb385666cf335673f59ec361fd1367648c2abfe
+        sha256: c40edb241c5b599866ece701c0580e6c4e572e4cf71e29306dccb515028af774
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -206,7 +206,7 @@ outputs:
         - aiohttp>=3.12.14,<4 # Needed for opensearch-py's async extra
         - opentelemetry-api >=1.40.0
         - pydantic >=2.10
-        - pymysql <1.2.1
+        - pymysql <1.2.4
         - python-dateutil
         - sqlalchemy-with-aiomysql
         - sqlalchemy-with-aiosqlite
@@ -229,7 +229,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-logic/diracx_logic-${{ version }}.tar.gz
-        sha256: d7a8c8d42fa6291a2073ccfe14744622cb5d5495a65600e6ed66ec1d4b9c4247
+        sha256: aa2c6a9dea592f476a72e67aeaaad43a7169fd3d18ed50ae9e94b62f0e45f96c
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -272,7 +272,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-routers/diracx_routers-${{ version }}.tar.gz
-        sha256: 23598dd2d9dfca1704a3b414f38755fc40b7c80572f02b7e70b0107300fffbec
+        sha256: b74fbf3e16ebfb27bfb505a2ea483c423a8b0c05ac125712af1786f5a16da2ba
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -293,7 +293,7 @@ outputs:
         - diracx-db ==${{ version }}
         - diracx-logic ==${{ version }}
         - diracx-tasks ==${{ version }}
-        - fastapi >=0.141.1,<0.142.0
+        - fastapi >=0.151.0,<0.152.0
         - httpx2
         - joserfc
         - opentelemetry-api >=1.40.0
@@ -324,7 +324,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-tasks/diracx_tasks-${{ version }}.tar.gz
-        sha256: 89ca5785e7a45ace654611f9b58cbb7303f812bf75a050905ec752d2cff59251
+        sha256: fd51540fcdfb0f23aeec58982743b259310edca6e74d62815153631437717411
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -375,7 +375,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-testing/diracx_testing-${{ version }}.tar.gz
-        sha256: 87681c36f9d1f4bcfadda6285ddc5f598c1828c22cca18ea910ccf182982dcd6
+        sha256: ed38160d33b97b9f26ac1ab0470999713d1717f13b25148b26a5449b0bd23429
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -423,7 +423,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx/diracx-${{ version }}.tar.gz
-        sha256: b4acbdf9997397506bcefaabbaa429163ac25a1de285d13c86df25cd43cda2ca
+        sha256: e44472170f88b6ea671c9e6baf79729cf57546c4eb5c245c248d802826aab04f
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
