@@ -165,7 +165,7 @@ outputs:
         - pydantic >=2.10
         - pyyaml
         - sh
-        - signurlarity >=0.3.1
+        - signurlarity >=0.3.2
 
     tests:
       - python:
@@ -206,7 +206,7 @@ outputs:
         - aiohttp>=3.12.14,<4 # Needed for opensearch-py's async extra
         - opentelemetry-api >=1.40.0
         - pydantic >=2.10
-        - pymysql <1.2.1
+        - pymysql <1.2.4
         - python-dateutil
         - sqlalchemy-with-aiomysql
         - sqlalchemy-with-aiosqlite
@@ -293,7 +293,7 @@ outputs:
         - diracx-db ==${{ version }}
         - diracx-logic ==${{ version }}
         - diracx-tasks ==${{ version }}
-        - fastapi >=0.141.1,<0.142.0
+        - fastapi >=0.151.0,<0.152.0
         - httpx2
         - joserfc
         - opentelemetry-api >=1.40.0
