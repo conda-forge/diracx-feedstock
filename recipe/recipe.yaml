@@ -1,5 +1,5 @@
 context:
-  version: "0.7.0"
+  version: "0.9.0"
 
 recipe:
   name: diracx
@@ -14,7 +14,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-api/diracx_api-${{ version }}.tar.gz
-        sha256: fb384f229cf4b0fd496a34da91e8285fca24006216a74ee2e6d7bfc3c8001d11
+        sha256: 2d28bf72cac78ebd3363634399f3695d7e35decb42c58d5b7fb3c47603cfb806
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -52,7 +52,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-cli/diracx_cli-${{ version }}.tar.gz
-        sha256: 11b0a03c414e9b3718f417425fc670debdf863d154b6543ddd942c7192d348f0
+        sha256: 69d1cb9c77348a857cf29e26fe4c4ce4bcefea7b36952228ce979ab1a93dc20f
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -100,7 +100,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-client/diracx_client-${{ version }}.tar.gz
-        sha256: 3476d07642901c631e1b254cdc92ff8c145aab4387cc1b94661a66d09671c685
+        sha256: 98de49bf29da70d12f48194f93cdcaba27e8e2b715ce98fbfc989d3d6b32b0da
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -140,7 +140,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-core/diracx_core-${{ version }}.tar.gz
-        sha256: 02eb431f94a74d14799a4f30a5c4cf8356af199949576c0ca6d3b31f40aae232
+        sha256: c959c6da305fa715b82c0a38fa3697f55662d9847ed4c7ebf4b8f48e7503cea7
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -185,7 +185,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-db/diracx_db-${{ version }}.tar.gz
-        sha256: cc8ec04fddcc559a873353365cb385666cf335673f59ec361fd1367648c2abfe
+        sha256: b1f449cb6d8ce39610db077b563df96c42a716476a3f4ae45f76d6d4dfbff198
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -229,7 +229,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-logic/diracx_logic-${{ version }}.tar.gz
-        sha256: d7a8c8d42fa6291a2073ccfe14744622cb5d5495a65600e6ed66ec1d4b9c4247
+        sha256: 06c6c1416faeed18123a45ce481ac121a3473f8b348a9d2c64822fce69de5656
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -272,7 +272,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-routers/diracx_routers-${{ version }}.tar.gz
-        sha256: 23598dd2d9dfca1704a3b414f38755fc40b7c80572f02b7e70b0107300fffbec
+        sha256: 8b84dc9404b3375cbaa9695a259f74cbbd0b59526e589fa23d6ff9ec162e15a2
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -324,7 +324,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-tasks/diracx_tasks-${{ version }}.tar.gz
-        sha256: 89ca5785e7a45ace654611f9b58cbb7303f812bf75a050905ec752d2cff59251
+        sha256: d46114720202430945478537788285568e1edaa5e50376462583dee605c7f260
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -375,7 +375,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx-testing/diracx_testing-${{ version }}.tar.gz
-        sha256: 87681c36f9d1f4bcfadda6285ddc5f598c1828c22cca18ea910ccf182982dcd6
+        sha256: 618a5bb232c698a795913bb3215144a7d6b9fd129bef158094802ce480364308
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
@@ -423,7 +423,7 @@ outputs:
 
     source:
       - url: https://pypi.org/packages/source/d/diracx/diracx-${{ version }}.tar.gz
-        sha256: b4acbdf9997397506bcefaabbaa429163ac25a1de285d13c86df25cd43cda2ca
+        sha256: adcc3639810027d53ae1cd68c327df3a48d673ea37141d158b0cb4e3b273f686
       - url: https://raw.githubusercontent.com/DIRACGrid/diracx/refs/tags/v${{ version }}/LICENSE
         sha256: bb2af8a15ea39a351e7a95d93cf8e4251c1ae6ae4cac8ee3a89cf9b155cd6e54
 
